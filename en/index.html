@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Betone — ad-free music player for Android, Windows and macOS</title>
+<meta name="description" content="Betone is a free music player for the files in your own folders: FLAC, MP3, APE, DSD and more, bit-perfect output, an equaliser that imports AutoEQ curves. Android, Windows and macOS, no ads, no account.">
+<link rel="canonical" href="https://egorplays1.github.io/betone-site/en/">
+<link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/">
+<link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/">
+<link rel="alternate" hreflang="x-default" href="https://egorplays1.github.io/betone-site/en/">
+<meta property="og:title" content="Betone — ad-free music player for Android, Windows and macOS">
+<meta property="og:description" content="Betone is a free music player for the files in your own folders: FLAC, MP3, APE, DSD and more, bit-perfect output, an equaliser that imports AutoEQ curves. Android, Windows and macOS, no ads, no account.">
+<meta property="og:url" content="https://egorplays1.github.io/betone-site/en/">
+<meta property="og:image" content="https://egorplays1.github.io/betone-site/img/en/desktop.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="../img/logo.png">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Betone", "description": "Betone is a free music player for the files in your own folders: FLAC, MP3, APE, DSD and more, bit-perfect output, an equaliser that imports AutoEQ curves. Android, Windows and macOS, no ads, no account.", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Music player", "operatingSystem": "Android 8.0+, Windows 10, Windows 11, macOS 11+", "softwareVersion": "0.2.7", "url": "https://egorplays1.github.io/betone-site/en/", "downloadUrl": "https://egorplays1.github.io/betone-site/en/download.html", "screenshot": ["https://egorplays1.github.io/betone-site/img/en/desktop.png", "https://egorplays1.github.io/betone-site/img/en/phone-playing.png"], "image": "https://egorplays1.github.io/betone-site/img/logo.png", "inLanguage": ["ru", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "Egor Tkachenko"}}</script>
+</head>
+<body>
+<!-- site:header -->
+<header><div class="page">
+  <a class="mark" href="index.html"><img src="../img/logo.png" alt="Betone">Betone</a>
+  <nav>
+    <a class="here" href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="download.html">Download</a>
+    <a href="news.html">What's new</a>
+  </nav>
+  <a class="lang" href="../index.html" hreflang="ru" lang="ru" title="Русский">RU</a>
+</div></header>
+<div class="raster"></div>
+<!-- /site:header -->
+
+<main class="page">
+  <h1>A music player for your own files</h1>
+  <p class="lead">Betone plays FLAC, MP3 and almost any audio file straight from your folders — bit-perfect, with an equaliser and without ads. Black and white, and the same on Android, Windows and macOS.</p>
+  <div class="cta">
+    <a class="button solid" id="main-dl" href="download.html">Download</a>
+    <span class="small" id="dl-note">version <span data-version>0.2.7</span> · free, no ads</span>
+  </div>
+
+  <div class="hero">
+    <img class="shot" src="../img/en/desktop.png" alt="Betone music player on a computer: folders on the left, the queue and the album playing on the right">
+    <img class="shot phone" src="../img/en/phone-playing.png" alt="Betone on Android, playing an album">
+  </div>
+
+  <div class="grid3 points">
+    <div class="slab"><h3>Your folders</h3><p class="small">No import and no library: your music as it lies on the disk, like in a file manager. Network drives and SD cards too.</p></div>
+    <div class="slab"><h3>Honest sound</h3><p class="small">Bit-perfect output on every system. An equaliser with AutoEQ curves for your headphones, when you want one.</p></div>
+    <div class="slab"><h3>Nothing extra</h3><p class="small">No accounts, ads or tracking. It goes online only to check for new versions — if you let it.</p></div>
+  </div>
+  <p class="small" style="margin-top:14px"><a href="features.html">More about what it does →</a></p>
+</main>
+
+<!-- site:footer -->
+<footer><div class="page">
+  <a href="privacy.html">Privacy</a>
+  <span>© 2026 Egor Tkachenko</span>
+</div></footer>
+<!-- /site:footer -->
+
+<script>
+  const ua = navigator.userAgent;
+  const os = /Android/.test(ua) ? ["Android", "Betone.apk"] : /Mac/.test(ua) ? ["Mac", "Betone-mac.zip"] : /Win/.test(ua) ? ["Windows", "Betone-windows.zip"] : null;
+  if (os) {
+    const b = document.getElementById("main-dl");
+    b.textContent = "Download for " + os[0];
+    b.href = "https://github.com/EgorPlays1/betone-site/releases/latest/download/" + os[1];
+    document.getElementById("dl-note").innerHTML += ' · <a href="download.html">other systems</a>';
+  }
+</script>
+</body>
+</html>

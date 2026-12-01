@@ -1,8 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://egorplays1.github.io/betone-site/</loc></url>
-  <url><loc>https://egorplays1.github.io/betone-site/features.html</loc></url>
-  <url><loc>https://egorplays1.github.io/betone-site/download.html</loc></url>
-  <url><loc>https://egorplays1.github.io/betone-site/news.html</loc></url>
-  <url><loc>https://egorplays1.github.io/betone-site/privacy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/features.html"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/download.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/download.html"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/news.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/news.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/news.html"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/en/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/features.html"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/en/download.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/download.html"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/en/news.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/news.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/news.html"/>
+  </url>
+  <url>
+    <loc>https://egorplays1.github.io/betone-site/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/privacy.html"/>
+  </url>
 </urlset>

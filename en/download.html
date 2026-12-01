@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Betone — free music player for Android, Windows and macOS</title>
+<meta name="description" content="Download Betone for free: an APK for Android, an app for Windows 10 and 11 and for Apple Silicon Macs. No ads, no sign-up.">
+<link rel="canonical" href="https://egorplays1.github.io/betone-site/en/download.html">
+<link rel="alternate" hreflang="ru" href="https://egorplays1.github.io/betone-site/download.html">
+<link rel="alternate" hreflang="en" href="https://egorplays1.github.io/betone-site/en/download.html">
+<link rel="alternate" hreflang="x-default" href="https://egorplays1.github.io/betone-site/en/download.html">
+<meta property="og:title" content="Download Betone — free music player for Android, Windows and macOS">
+<meta property="og:description" content="Download Betone for free: an APK for Android, an app for Windows 10 and 11 and for Apple Silicon Macs. No ads, no sign-up.">
+<meta property="og:url" content="https://egorplays1.github.io/betone-site/en/download.html">
+<meta property="og:image" content="https://egorplays1.github.io/betone-site/img/en/desktop.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="../img/logo.png">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Betone", "description": "Betone is a free music player for the files in your own folders: FLAC, MP3, APE, DSD and more, bit-perfect output, an equaliser that imports AutoEQ curves. Android, Windows and macOS, no ads, no account.", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "Music player", "operatingSystem": "Android 8.0+, Windows 10, Windows 11, macOS 11+", "softwareVersion": "0.2.7", "url": "https://egorplays1.github.io/betone-site/en/", "downloadUrl": "https://egorplays1.github.io/betone-site/en/download.html", "screenshot": ["https://egorplays1.github.io/betone-site/img/en/desktop.png", "https://egorplays1.github.io/betone-site/img/en/phone-playing.png"], "image": "https://egorplays1.github.io/betone-site/img/logo.png", "inLanguage": ["ru", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}, "author": {"@type": "Person", "name": "Egor Tkachenko"}}</script>
+</head>
+<body>
+<!-- site:header -->
+<header><div class="page">
+  <a class="mark" href="index.html"><img src="../img/logo.png" alt="Betone">Betone</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a class="here" href="download.html">Download</a>
+    <a href="news.html">What's new</a>
+  </nav>
+  <a class="lang" href="../download.html" hreflang="ru" lang="ru" title="Русский">RU</a>
+</div></header>
+<div class="raster"></div>
+<!-- /site:header -->
+
+<main class="page">
+  <h1>Download Betone <span data-version>0.2.7</span></h1>
+  <p class="lead" style="margin-bottom:32px">Free, with no ads and no sign-up.</p>
+
+  <div class="grid3">
+    <div class="slab" data-os="android">
+      <h2>Android</h2>
+      <p class="small">8.0 or later, arm64</p>
+      <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone.apk">Betone.apk</a>
+      <details><summary>How to install</summary>
+        <p>Allow your browser or file manager to install apps. On first launch Betone asks for file access — without it, .cue sheets and covers stay hidden.</p></details>
+    </div>
+    <div class="slab" data-os="mac">
+      <h2>macOS</h2>
+      <p class="small">11 or later, Apple Silicon</p>
+      <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone-mac.zip">Betone-mac.zip</a>
+      <details><summary>How to install</summary>
+        <p>Unzip it and drag Betone into Applications. The first time, open it with a right click → Open: the app is not yet signed with Apple.</p></details>
+    </div>
+    <div class="slab" data-os="win">
+      <h2>Windows</h2>
+      <p class="small">10 and 11, 64-bit</p>
+      <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone-windows.zip">Betone-windows.zip</a>
+      <details><summary>How to install</summary>
+        <p>Unzip it anywhere and run Betone.exe. SmartScreen may warn about an unknown publisher: More info → Run anyway.</p></details>
+    </div>
+  </div>
+</main>
+
+<!-- site:footer -->
+<footer><div class="page">
+  <a href="privacy.html">Privacy</a>
+  <span>© 2026 Egor Tkachenko</span>
+</div></footer>
+<!-- /site:footer -->
+
+<script>
+  // Put this system's download first and mark it.
+  const ua = navigator.userAgent;
+  const os = /Android/.test(ua) ? "android" : /Mac/.test(ua) ? "mac" : /Win/.test(ua) ? "win" : null;
+  const cell = os && document.querySelector(`[data-os="${os}"]`);
+  if (cell) {
+    cell.parentNode.prepend(cell);
+    cell.querySelector(".button").classList.add("solid");
+  }
+</script>
+</body>
+</html>
