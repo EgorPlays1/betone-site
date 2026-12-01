@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://egorplays1.github.io/betone-site/sitemap.xml

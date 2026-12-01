@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Скачать Betone для Android, macOS и Windows</title>
+<meta name="description" content="Скачать Betone бесплатно: APK для Android, приложение для Mac на Apple Silicon и для Windows 10 и 11.">
+<link rel="canonical" href="https://egorplays1.github.io/betone-site/download.html">
+<meta property="og:title" content="Скачать Betone для Android, macOS и Windows">
+<meta property="og:description" content="Скачать Betone бесплатно: APK для Android, приложение для Mac на Apple Silicon и для Windows 10 и 11.">
+<meta property="og:url" content="https://egorplays1.github.io/betone-site/download.html">
+<meta property="og:image" content="https://egorplays1.github.io/betone-site/img/desktop.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="download">
+<script src="site.js"></script>
+
+<main class="page">
+  <h1>Скачать Betone <span data-version>0.2.6</span></h1>
+  <p class="lead" style="margin-bottom:32px">Бесплатно. Скоро в RuStore.</p>
+
+  <div class="grid3">
+    <div class="slab" data-os="android">
+      <h2>Android</h2>
+      <p class="small">8.0 и новее, arm64</p>
+      <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone.apk">Betone.apk</a>
+      <details><summary>Как установить</summary>
+        <p>Разрешите установку из браузера или файлового менеджера. При первом запуске Betone попросит доступ к файлам — без него не видны .cue и обложки.</p></details>
+    </div>
+    <div class="slab" data-os="mac">
+      <h2>macOS</h2>
+      <p class="small">11 и новее, Apple Silicon</p>
+      <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone-mac.zip">Betone-mac.zip</a>
+      <details><summary>Как установить</summary>
+        <p>Распакуйте и перетащите Betone в «Программы». В первый раз откройте правым щелчком → «Открыть»: приложение пока не подписано у Apple.</p></details>
+    </div>
+    <div class="slab" data-os="win">
+      <h2>Windows</h2>
+      <p class="small">10 и 11, 64-бит</p>
+      <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone-windows.zip">Betone-windows.zip</a>
+      <details><summary>Как установить</summary>
+        <p>Распакуйте куда угодно и запустите Betone.exe. SmartScreen может предупредить о неизвестном издателе: «Подробнее» → «Выполнить в любом случае».</p></details>
+    </div>
+  </div>
+
+</main>
+
+
+<script>
+  // Put this system's download first and mark it.
+  const ua = navigator.userAgent;
+  const os = /Android/.test(ua) ? "android" : /Mac/.test(ua) ? "mac" : /Win/.test(ua) ? "win" : null;
+  const cell = os && document.querySelector(`[data-os="${os}"]`);
+  if (cell) {
+    cell.parentNode.prepend(cell);
+    cell.querySelector(".button").classList.add("solid");
+  }
+</script>
+</body>
+</html>

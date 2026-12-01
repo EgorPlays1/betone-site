@@ -1,57 +1,54 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Betone</title>
-<style>
-  :root { --paper: #fff; --ink: #000; }
-  body { background: var(--paper); color: var(--ink); margin: 0; font: 16px/1.5 Monaco, Menlo, "Courier New", monospace; }
-  main { max-width: 680px; margin: 32px auto; padding: 0 16px; }
-  .window { border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); }
-  .title { border-bottom: 2px solid var(--ink); padding: 6px 12px; font-weight: bold;
-           background: repeating-linear-gradient(var(--paper) 0 2px, var(--ink) 2px 3px); }
-  .title span { background: var(--paper); padding: 0 8px; }
-  .body { padding: 8px 20px 20px; }
-  img { image-rendering: pixelated; width: 256px; height: 256px; max-width: 100%; height: auto; }
-  a { color: var(--ink); }
-  h2 { font-size: 16px; margin: 24px 0 8px; text-transform: uppercase; letter-spacing: 1px; }
-  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
-  .button { display: inline-block; border: 2px solid var(--ink); border-radius: 8px; padding: 6px 14px;
-            text-decoration: none; font-weight: bold; box-shadow: 3px 3px 0 var(--ink); }
-  .button:active { box-shadow: none; transform: translate(3px, 3px); }
-  small { display: block; }
-</style>
+<title>Betone — плеер для своей музыки</title>
+<meta name="description" content="Betone — бесплатный плеер для музыки из ваших папок на Android, macOS и Windows. Бит-в-бит, эквалайзеры с импортом AutoEQ, 20 МБ, без рекламы и аккаунтов.">
+<link rel="canonical" href="https://egorplays1.github.io/betone-site/">
+<meta property="og:title" content="Betone — плеер для своей музыки">
+<meta property="og:description" content="Betone — бесплатный плеер для музыки из ваших папок на Android, macOS и Windows. Бит-в-бит, эквалайзеры с импортом AutoEQ, 20 МБ, без рекламы и аккаунтов.">
+<meta property="og:url" content="https://egorplays1.github.io/betone-site/">
+<meta property="og:image" content="https://egorplays1.github.io/betone-site/img/desktop.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-<div class="window">
-<div class="title"><span>Betone</span></div>
-<div class="body">
-<p><img src="icon.png" alt="Значок Betone: кирпичная стена с утопленной кнопкой play"></p>
-<p>Плеер для своей музыки в стиле Макинтоша 1987 года — для Android, macOS и Windows.
-Слушает альбомы целиком, играет почти любые форматы, ничего не собирает и не отправляет.</p>
-<h2>Скачать — версия 0.2.6</h2>
-<div class="buttons">
-  <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone.apk">Android</a>
-  <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone-mac.zip">macOS</a>
-  <a class="button" href="https://github.com/EgorPlays1/betone-site/releases/latest/download/Betone-windows.zip">Windows</a>
-</div>
-<p><b>Android</b> 8.0 и новее, arm64. Разрешите установку из браузера или файлового менеджера.
-При первом запуске Betone попросит доступ ко всем файлам — без него не видны .cue и обложки.</p>
-<p><b>macOS</b> 11 и новее, Apple Silicon. Распакуйте и перетащите Betone в «Программы».
-В первый раз откройте правым щелчком → «Открыть»: Betone пока не подписан у Apple.</p>
-<p><b>Windows</b> 10 и 11, 64-бит. Распакуйте куда угодно и запустите Betone.exe.
-SmartScreen может предупредить о неизвестном издателе: «Подробнее» → «Выполнить в любом случае».</p>
-<p>Раньше плеер назывался Arafura. На компьютере настройки и списки переходят сами.
-На Android Betone ставится рядом как новое приложение: перенесите всё резервной копией
-(«Настройки» → «Резервная копия»), потом Arafura можно удалить.</p>
-<p>Скоро в RuStore.</p>
-<p><a href="privacy.html">Политика конфиденциальности</a></p>
-<p>© 2026 Егор Ткаченко. Сделано на <a href="https://slint.dev">Slint</a>;
-редкие форматы играет <a href="https://ffmpeg.org">FFmpeg</a> (LGPL).</p>
-</div>
-</div>
+<body data-page="index">
+<script src="site.js"></script>
+
+<main class="page">
+  <h1>Плеер для своей музыки</h1>
+  <p class="lead">Играет файлы из ваших папок. Чёрно-белый, тяжёлый на вид и лёгкий на деле — один и тот же на Android, macOS и Windows.</p>
+  <div class="cta">
+    <a class="button solid" id="main-dl" href="download.html">Скачать</a>
+    <span class="small" id="dl-note">версия <span data-version>0.2.6</span> · бесплатно, без рекламы</span>
+  </div>
+
+  <div class="hero">
+    <img class="shot" src="img/desktop.png" alt="Betone на компьютере: папки слева, очередь справа">
+    <img class="shot phone" src="img/phone-playing.png" alt="Betone на телефоне: играет альбом">
+  </div>
+
+  <div class="grid3 points">
+    <div class="slab"><h3>Свои папки</h3><p class="small">Без импорта и медиатеки: музыка видна так, как лежит на диске. Сетевые диски и SD-карты тоже.</p></div>
+    <div class="slab"><h3>Честный звук</h3><p class="small">Бит-в-бит на всех системах. Эквалайзеры — когда захочется.</p></div>
+    <div class="slab"><h3>20 МБ</h3><p class="small">Без аккаунтов, рекламы и слежки. Android-версии не нужен интернет.</p></div>
+  </div>
+  <p class="small" style="margin-top:14px"><a href="features.html">Подробнее о возможностях →</a></p>
 </main>
+
+
+<script>
+  const ua = navigator.userAgent;
+  const os = /Android/.test(ua) ? ["Android", "Betone.apk"] : /Mac/.test(ua) ? ["Mac", "Betone-mac.zip"] : /Win/.test(ua) ? ["Windows", "Betone-windows.zip"] : null;
+  if (os) {
+    const b = document.getElementById("main-dl");
+    b.textContent = "Скачать для " + os[0];
+    b.href = "https://github.com/EgorPlays1/betone-site/releases/latest/download/" + os[1];
+    document.getElementById("dl-note").innerHTML += ' · <a href="download.html">другие системы</a>';
+  }
+</script>
 </body>
 </html>
