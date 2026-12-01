@@ -3,7 +3,7 @@
 // page matches is marked as the current one.
 (function () {
   // The version on sale: the only place to change it on a release.
-  const version = "0.2.6";
+  const version = "0.2.7";
   const pages = [
     ["index", "Главная"],
     ["features", "Возможности"],
