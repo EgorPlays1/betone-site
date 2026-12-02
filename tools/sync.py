@@ -142,10 +142,19 @@ def head(lang, page):
         lines.append('<script type="application/ld+json">' + json.dumps(app_data(lang), ensure_ascii=False) + "</script>")
     if LIVEINTERNET:
         # LiveInternet's own invisible counter: one image request per page.
+        # A press on a Download button counts too, as a visit to
+        # download/mac, download/windows or download/android: the files
+        # themselves live on GitHub, out of the counter's sight.
         lines.append(
-            '<script>new Image().src="https://counter.yadro.ru/hit?r"+escape(document.referrer)'
+            "<script>(function(d){"
+            'function hit(u,h){new Image().src="https://counter.yadro.ru/hit?r"+escape(d.referrer)'
             '+((typeof(screen)=="undefined")?"":";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?screen.colorDepth:screen.pixelDepth))'
-            '+";u"+escape(document.URL)+";h"+escape(document.title.substring(0,150))+";"+Math.random();</script>'
+            '+";u"+escape(u)+";h"+escape(h.substring(0,150))+";"+Math.random()}'
+            "hit(d.URL,d.title);"
+            'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;'
+            'var m=a.href.match(/releases\\/latest\\/download\\/Betone(?:-(mac|windows))?\\.(?:zip|apk)$/);if(!m)return;'
+            'var p=m[1]||"android";hit("'+SITE+'download/"+p,"Download "+p)},true)'
+            "})(document)</script>"
         )
     return "<head>\n" + "\n".join(lines) + "\n</head>"
 
