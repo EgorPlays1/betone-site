@@ -10,7 +10,8 @@ scripts. This script rewrites, in every page:
   the app's description for search engines (home and download pages);
 - the header between <!-- site:header --> and <!-- /site:header -->;
 - the footer between <!-- site:footer --> and <!-- /site:footer -->;
-- every <span data-version>…</span>, to VERSION.
+- every <span data-version>…</span>, to VERSION;
+- the visit counter (GOATCOUNTER), when it is set.
 
 The header and footer are plain HTML in the page, so search engines that
 run no scripts still see them and their links.
@@ -27,6 +28,9 @@ VERSION = "0.2.9"
 SITE = "https://egorplays1.github.io/betone-site/"
 ROOT = Path(__file__).resolve().parent.parent
 RELEASES = "https://github.com/EgorPlays1/betone-site/releases/latest/download/"
+# Visits, counted by GoatCounter: no cookies, nothing personal kept. The
+# name chosen at goatcounter.com (NAME.goatcounter.com); empty = no counter.
+GOATCOUNTER = ""
 
 PAGES = ["index", "features", "download", "news", "privacy"]
 
@@ -135,6 +139,8 @@ def head(lang, page):
     ]
     if page in ("index", "download"):
         lines.append('<script type="application/ld+json">' + json.dumps(app_data(lang), ensure_ascii=False) + "</script>")
+    if GOATCOUNTER:
+        lines.append(f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
     return "<head>\n" + "\n".join(lines) + "\n</head>"
 
 
