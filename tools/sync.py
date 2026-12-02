@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RELEASES = "https://github.com/EgorPlays1/betone-site/releases/latest/download/"
 # Visits, counted by GoatCounter: no cookies, nothing personal kept. The
 # name chosen at goatcounter.com (NAME.goatcounter.com); empty = no counter.
-GOATCOUNTER = ""
+GOATCOUNTER = "betone"
 
 PAGES = ["index", "features", "download", "news", "privacy"]
 
