@@ -11,7 +11,7 @@ scripts. This script rewrites, in every page:
 - the header between <!-- site:header --> and <!-- /site:header -->;
 - the footer between <!-- site:footer --> and <!-- /site:footer -->;
 - every <span data-version>…</span>, to VERSION;
-- the visit counter (GOATCOUNTER), when it is set.
+- the visit counter (LIVEINTERNET), when it is on.
 
 The header and footer are plain HTML in the page, so search engines that
 run no scripts still see them and their links.
@@ -28,9 +28,10 @@ VERSION = "0.2.9"
 SITE = "https://egorplays1.github.io/betone-site/"
 ROOT = Path(__file__).resolve().parent.parent
 RELEASES = "https://github.com/EgorPlays1/betone-site/releases/latest/download/"
-# Visits, counted by GoatCounter: no cookies, nothing personal kept. The
-# name chosen at goatcounter.com (NAME.goatcounter.com); empty = no counter.
-GOATCOUNTER = "betone"
+# Visits, counted by LiveInternet's invisible counter (GoatCounter is
+# blocked in Russia). Stats: liveinternet.ru/stat/egorplays1.github.io/.
+# False = no counter.
+LIVEINTERNET = True
 
 PAGES = ["index", "features", "download", "news", "privacy"]
 
@@ -139,8 +140,13 @@ def head(lang, page):
     ]
     if page in ("index", "download"):
         lines.append('<script type="application/ld+json">' + json.dumps(app_data(lang), ensure_ascii=False) + "</script>")
-    if GOATCOUNTER:
-        lines.append(f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
+    if LIVEINTERNET:
+        # LiveInternet's own invisible counter: one image request per page.
+        lines.append(
+            '<script>new Image().src="https://counter.yadro.ru/hit?r"+escape(document.referrer)'
+            '+((typeof(screen)=="undefined")?"":";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?screen.colorDepth:screen.pixelDepth))'
+            '+";u"+escape(document.URL)+";h"+escape(document.title.substring(0,150))+";"+Math.random();</script>'
+        )
     return "<head>\n" + "\n".join(lines) + "\n</head>"
 
 
