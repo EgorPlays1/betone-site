@@ -25,6 +25,10 @@ import re
 from pathlib import Path
 
 VERSION = "0.2.9"
+# 0.2.10 is Android only: its release is not GitHub's "latest" (Mac and
+# Windows stay on 0.2.9), and the Android links in index.html and
+# download.html name v0.2.10. On the next release for all three, point
+# them back at releases/latest.
 SITE = "https://egorplays1.github.io/betone-site/"
 ROOT = Path(__file__).resolve().parent.parent
 RELEASES = "https://github.com/EgorPlays1/betone-site/releases/latest/download/"
@@ -152,7 +156,7 @@ def head(lang, page):
             '+";u"+escape(u)+";h"+escape(h.substring(0,150))+";"+Math.random()}'
             "hit(d.URL,d.title);"
             'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;'
-            'var m=a.href.match(/releases\\/latest\\/download\\/Betone(?:-(mac|windows))?\\.(?:zip|apk)$/);if(!m)return;'
+            'var m=a.href.match(/releases\\/(?:latest\\/download|download\\/v[0-9.]+)\\/Betone(?:-(mac|windows))?\\.(?:zip|apk)$/);if(!m)return;'
             'var p=m[1]||"android";hit("'+SITE+'download/"+p,"Download "+p)},true)'
             "})(document)</script>"
         )

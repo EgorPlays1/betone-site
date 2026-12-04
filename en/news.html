@@ -17,7 +17,7 @@
 <meta property="og:locale" content="en_US">
 <link rel="icon" href="../img/logo.png">
 <link rel="stylesheet" href="../style.css">
-<script>(function(d){function hit(u,h){new Image().src="https://counter.yadro.ru/hit?r"+escape(d.referrer)+((typeof(screen)=="undefined")?"":";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?screen.colorDepth:screen.pixelDepth))+";u"+escape(u)+";h"+escape(h.substring(0,150))+";"+Math.random()}hit(d.URL,d.title);d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var m=a.href.match(/releases\/latest\/download\/Betone(?:-(mac|windows))?\.(?:zip|apk)$/);if(!m)return;var p=m[1]||"android";hit("https://egorplays1.github.io/betone-site/download/"+p,"Download "+p)},true)})(document)</script>
+<script>(function(d){function hit(u,h){new Image().src="https://counter.yadro.ru/hit?r"+escape(d.referrer)+((typeof(screen)=="undefined")?"":";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?screen.colorDepth:screen.pixelDepth))+";u"+escape(u)+";h"+escape(h.substring(0,150))+";"+Math.random()}hit(d.URL,d.title);d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var m=a.href.match(/releases\/(?:latest\/download|download\/v[0-9.]+)\/Betone(?:-(mac|windows))?\.(?:zip|apk)$/);if(!m)return;var p=m[1]||"android";hit("https://egorplays1.github.io/betone-site/download/"+p,"Download "+p)},true)})(document)</script>
 </head>
 <body>
 <!-- site:header -->
@@ -39,6 +39,7 @@
   <p class="lead" style="margin-bottom:32px">Every build gets its own version.</p>
 
   <ul class="log">
+    <li><b>0.2.10</b><span class="date small">4 December</span><span>Android only. Clearer names: “Check for updates”, the Animations tab, “Add to Queue” in a playlist, “Par. EQ” and “Graph. EQ” in Sound (Russian). Noise stays folded until you open it. New versions are in Settings → General. Folders show their name only. On Playing, Edit is now a ••• button.</span></li>
     <li><b>0.2.9</b><span class="date small">2 December</span><span>Lists are now called playlists. On a phone the tab names are written in full and the icons line up evenly. Every setting has a short note under it; the glitch is off by default, in Ink or RGB. When a backup is loaded, playlists find their tracks by path, then by file name and tags.</span></li>
     <li><b>0.2.8</b><span class="date small">1 December</span><span>Lists move between phone and computer through the backup, even where the music lies under another path; each device keeps its own queue. Prefs → Data explains what the backup holds and what it does not. Files play as encoded: silence trimming is gone.</span></li>
     <li><b>0.2.7</b><span class="date small">1 December</span><span>Tracks play without gaps, even across files. Updates: Betone asks whether to check for new versions, and on Mac and Windows installs them in one click. Auto preamp and a look-ahead limiter; the compressor no longer makes things quieter. An equaliser curve can be dropped onto the window. The tray is a plain system menu.</span></li>
