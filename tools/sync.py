@@ -24,10 +24,10 @@ import json
 import re
 from pathlib import Path
 
-VERSION = "0.2.14"
+VERSION = "0.2.15"
 SITE = "https://egorplays1.github.io/betone-site/"
 ROOT = Path(__file__).resolve().parent.parent
-RELEASES = "https://github.com/EgorPlays1/betone-site/releases/latest/download/"
+RELEASES = f"https://github.com/EgorPlays1/betone-site/releases/download/v{VERSION}/"
 # Visits, counted by LiveInternet's invisible counter (GoatCounter is
 # blocked in Russia). Stats: liveinternet.ru/stat/egorplays1.github.io/.
 # False = no counter.
@@ -197,7 +197,20 @@ def sync(lang, page):
     text = re.sub(r"<!-- site:header -->.*?<!-- /site:header -->", lambda _: header(lang, page), text, count=1, flags=re.S)
     text = re.sub(r"<!-- site:footer -->.*?<!-- /site:footer -->", lambda _: footer(lang), text, count=1, flags=re.S)
     text = re.sub(r"<span data-version>[^<]*</span>", f"<span data-version>{VERSION}</span>", text)
+    text = packages(text)
     path.write_text(text, encoding="utf-8")
+
+
+# The packages carry the version in their names (Betone-0.2.15.apk,
+# Betone-0.2.15-mac.zip): every link to one, and its file name in the page
+# (button text, the home page's script), points at this version's release.
+PACKAGE = r"Betone(?:-\d+(?:\.\d+)+)?(\.apk|-mac\.zip|-windows\.zip)"
+
+
+def packages(text):
+    text = re.sub(r"https://github\.com/EgorPlays1/betone-site/releases/(?:latest/download|download/v[\d.]+)/",
+                  f"https://github.com/EgorPlays1/betone-site/releases/download/v{VERSION}/", text)
+    return re.sub(PACKAGE, lambda m: f"Betone-{VERSION}{m.group(1)}", text)
 
 
 def sitemap():
