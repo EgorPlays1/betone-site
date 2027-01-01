@@ -24,7 +24,7 @@ import json
 import re
 from pathlib import Path
 
-VERSION = "0.2.17"
+VERSION = "0.2.18"
 SITE = "https://egorplays1.github.io/betone-site/"
 ROOT = Path(__file__).resolve().parent.parent
 RELEASES = f"https://github.com/EgorPlays1/betone-site/releases/download/v{VERSION}/"
